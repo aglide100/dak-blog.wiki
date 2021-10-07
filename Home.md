@@ -1,5 +1,10 @@
 Welcome to the dak-blog wiki!
 
+This blog basically can wirrten at markdown
+ 
+whole data is transfer with a gRPC protocol.
+
+
 
 WIP 
 
